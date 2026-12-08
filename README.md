@@ -1,7 +1,4 @@
 # 零錢本 個人記帳
-<img width="1196" height="891" alt="image" src="https://github.com/user-attachments/assets/be47d0bd-c994-498d-9ea9-69be2563f4d7" />
-
-
 ## 課程與作者資訊
 
 - 課號與課程名稱：BA5077 AI人工智慧導論
